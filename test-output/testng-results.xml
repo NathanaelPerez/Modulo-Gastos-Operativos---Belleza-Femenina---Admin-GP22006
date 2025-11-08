@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-07T20:11:54 CST" name="Default suite" finished-at="2025-11-07T20:12:07 CST" duration-ms="12923">
+    <groups>
+    </groups>
+    <test started-at="2025-11-07T20:11:54 CST" name="Default test" finished-at="2025-11-07T20:12:07 CST" duration-ms="12923">
+      <class name="Integracion.GastosIntegracion">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:Integracion.GastosIntegracion@52bf72b5]" started-at="2025-11-07T20:11:54 CST" name="setUp" finished-at="2025-11-07T20:11:56 CST" duration-ms="2473" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="loginYIrAListadoGastos()[pri:0, instance:Integracion.GastosIntegracion@52bf72b5]" started-at="2025-11-07T20:11:56 CST" name="loginYIrAListadoGastos" finished-at="2025-11-07T20:12:00 CST" duration-ms="3571" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginYIrAListadoGastos -->
+        <test-method signature="registrarNuevoGasto()[pri:1, instance:Integracion.GastosIntegracion@52bf72b5]" started-at="2025-11-07T20:12:00 CST" name="registrarNuevoGasto" finished-at="2025-11-07T20:12:02 CST" depends-on-methods="Integracion.GastosIntegracion.loginYIrAListadoGastos" duration-ms="1649" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- registrarNuevoGasto -->
+        <test-method signature="verDetalleYVolverAlListado()[pri:2, instance:Integracion.GastosIntegracion@52bf72b5]" started-at="2025-11-07T20:12:02 CST" name="verDetalleYVolverAlListado" finished-at="2025-11-07T20:12:03 CST" depends-on-methods="Integracion.GastosIntegracion.registrarNuevoGasto" duration-ms="1020" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verDetalleYVolverAlListado -->
+        <test-method signature="editarYActualizarUltimoGasto()[pri:3, instance:Integracion.GastosIntegracion@52bf72b5]" started-at="2025-11-07T20:12:03 CST" name="editarYActualizarUltimoGasto" finished-at="2025-11-07T20:12:04 CST" depends-on-methods="Integracion.GastosIntegracion.verDetalleYVolverAlListado" duration-ms="1721" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- editarYActualizarUltimoGasto -->
+        <test-method signature="eliminarUltimoGastoOperativo()[pri:4, instance:Integracion.GastosIntegracion@52bf72b5]" started-at="2025-11-07T20:12:04 CST" name="eliminarUltimoGastoOperativo" finished-at="2025-11-07T20:12:07 CST" depends-on-methods="Integracion.GastosIntegracion.editarYActualizarUltimoGasto" duration-ms="2119" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- eliminarUltimoGastoOperativo -->
+        <test-method signature="redirigirYVerificarListadoFinal()[pri:5, instance:Integracion.GastosIntegracion@52bf72b5]" started-at="2025-11-07T20:12:07 CST" name="redirigirYVerificarListadoFinal" finished-at="2025-11-07T20:12:07 CST" depends-on-methods="Integracion.GastosIntegracion.eliminarUltimoGastoOperativo" duration-ms="280" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- redirigirYVerificarListadoFinal -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Integracion.GastosIntegracion@52bf72b5]" started-at="2025-11-07T20:12:07 CST" name="tearDown" finished-at="2025-11-07T20:12:07 CST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- Integracion.GastosIntegracion -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
